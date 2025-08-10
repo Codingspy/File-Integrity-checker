@@ -15,31 +15,10 @@ A sleek and lightweight desktop application built with **CustomTkinter**, design
   - 🟧 Deleted files
 - 🎨 Dark-themed, modern GUI using CustomTkinter.
 
----
-
-## 🔁 Version History
-
-- ✅ [`v1` – File Integrity Checker with GUI](https://github.com/esraamahmoudhamza/File-Integrity-Checker-with-GUI)  
-  A simple GUI version with basic file hashing.
-
-- 🌟 `v2` – *(this version)*  
-  Improved design, added hash comparison, color-coded results, and a better UI experience.
-
 --- 
 
-## 📷 Preview (Live Demo)
-
-Want to see the app in action?  
-🎥 **Watch the live demo on my YouTube channel**:  
-[🔗 EsraaCodes – YouTube Channel](https://www.youtube.com/@EsraaCodes)
-
----
-
-## 📜 License
-This project is licensed under the MIT License.
-
 ## 🙌 Author
-Esraa Mahmoud Hamza
+Praveen
 
 
 
